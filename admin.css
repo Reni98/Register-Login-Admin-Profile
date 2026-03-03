@@ -1,0 +1,107 @@
+/* ===== ALAP ===== */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #F4E9D7;
+  min-height: 100vh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* ===== FEJLÉC ===== */
+
+h2 {
+  text-align: center;
+  color: #6FA4AF;
+  font-size: 28px;
+}
+
+/* ===== TÁBLÁZAT KÁRTYA ===== */
+
+#adminTable {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Fejléc */
+#adminTable thead {
+  background-color: #6FA4AF;
+  color: white;
+}
+
+#adminTable th,
+#adminTable td {
+  padding: 14px;
+  text-align: left;
+}
+
+/* Sorok */
+#adminTable tbody tr:nth-child(even) {
+  background-color: #F4E9D7;
+}
+
+#adminTable tbody tr:hover {
+  background-color: #B8C4A9;
+  transition: 0.3s;
+}
+
+/* ===== GOMB ===== */
+
+#logoutBtn {
+  justify-self: center;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 8px;
+  background-color: #D97D55;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+#logoutBtn:hover {
+  background-color: #c96d47;
+}
+
+/* ===== RESPONSIVE – TABLET ===== */
+
+@media (max-width: 768px) {
+
+  #adminTable th,
+  #adminTable td {
+    padding: 10px;
+    font-size: 14px;
+  }
+
+}
+
+/* ===== RESPONSIVE – MOBILE ===== */
+
+@media (max-width: 600px) {
+
+  #adminTable {
+    display: block;
+    overflow-x: auto;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+  #logoutBtn {
+    width: 100%;
+  }
+}

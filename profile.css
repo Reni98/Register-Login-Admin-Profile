@@ -1,0 +1,135 @@
+/* ===== ALAP ===== */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #F4E9D7;
+  min-height: 100vh;
+  padding: 40px 20px;
+  display: grid;
+  justify-items: center;
+  gap: 25px;
+}
+
+/* ===== CÍM ===== */
+
+h2 {
+  color: #6FA4AF;
+  font-size: 28px;
+  text-align: center;
+}
+
+/* ===== PROFIL TÁBLA (CARD STÍLUS) ===== */
+
+#profileTable {
+  width: 100%;
+  max-width: 700px;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+#profileTable th {
+  background-color: #6FA4AF;
+  color: white;
+  padding: 14px;
+  text-align: left;
+}
+
+#profileTable td {
+  padding: 14px;
+  border-bottom: 1px solid #eee;
+}
+
+#profileTable tr:last-child td {
+  border-bottom: none;
+}
+
+#profileTable tr:nth-child(even) td {
+  background-color: #F4E9D7;
+}
+
+/* ===== GOMBOK GRID LAYOUTBAN ===== */
+
+button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-size: 15px;
+  min-width: 180px;
+}
+
+/* Alap gomb (Edit) */
+#editBtn {
+  background-color: #6FA4AF;
+  color: white;
+}
+
+#editBtn:hover {
+  background-color: #5a909a;
+}
+
+/* Add Book */
+#addBookBtn {
+  background-color: #B8C4A9;
+}
+
+#addBookBtn:hover {
+  background-color: #a7b594;
+}
+
+/* Logout */
+#logoutBtn {
+  background-color: #D97D55;
+  color: white;
+}
+
+#logoutBtn:hover {
+  background-color: #c96d47;
+}
+
+/* JS által létrehozott gombok */
+body > button {
+  margin-top: 5px;
+}
+
+/* ===== RESPONSIVE GOMB ELRENDEZÉS ===== */
+
+@media (min-width: 768px) {
+
+  body {
+    grid-template-columns: 1fr;
+  }
+
+  #profileTable {
+    grid-column: 1;
+  }
+
+  /* Gombokat grid-be rendezzük */
+  #editBtn,
+  #addBookBtn,
+  #logoutBtn,
+  body > button {
+    width: 220px;
+  }
+
+}
+
+@media (max-width: 767px) {
+
+  button {
+    width: 100%;
+    max-width: 400px;
+  }
+
+}
